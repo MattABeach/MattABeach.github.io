@@ -5,16 +5,13 @@ title: "Contact"
 <h1>My Portfolio</h1>
 
 <div>
+    {% capture figma %}
+    <iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="800" height="450" src="https://embed.figma.com/design/J3IS4A6Yxa4MkA5z6J4Zec/BrandClock-Assignment?node-id=7-53&embed-host=share" allowfullscreen></iframe>
+    {% endcapture %}
 
-    <div class="image-container">
-    <a href="https://www.figma.com/design/J3IS4A6Yxa4MkA5z6J4Zec/BrandClock-Assignment?node-id=7-53&t=istTNO71ogUvrVXH-1" target="_blank">
-    <img src="assets/Brand_Clock_Img.png" alt="Image of Figma designed Brand Clock with scrolling words." width="400">
-    </a>
-       <div class="centered-text">
-        <p>To Preview the clock: click on the link/image,</p>
-        <p>select Frame 1 (top-left of image) and press Shift+Space Bar.</p>
-    </div>
-  </div>
+    {% include portfolio_item.html embed=figma caption="Figma designed Brand Clock"  description="A Figma designed Brand Clock with scrolling text, Now is your Moment, Time, Chance." %}
+
+    
 </div>
 
 <h2>My Resume</h2>
