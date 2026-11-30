@@ -3,9 +3,11 @@ layout: default
 title: "Contact"
 ---
 <h1>My Portfolio</h1>
-<p>place holder</p>
-<img src="assets/Brand_Clock_Img.png" alt="descript..." width="400"> 
-<a href="[https://www.flickr.com/photos/204473495@N04/albums](https://www.figma.com/design/J3IS4A6Yxa4MkA5z6J4Zec/BrandClock-Assignment?node-id=7-53&t=istTNO71ogUvrVXH-1)"> </a>
+
+<div>
+  <img src="assets/Brand_Clock_Img.png" alt="descript..." width="400"> 
+  <a href="[https://www.flickr.com/photos/204473495@N04/albums](https://www.figma.com/design/J3IS4A6Yxa4MkA5z6J4Zec/BrandClock-Assignment?node-id=7-53&t=istTNO71ogUvrVXH-1)"> </a>
+</div>  
 <h2>My Resume</h2>
 <p>Work Experience</p>
   <div>
