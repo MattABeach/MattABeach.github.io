@@ -16,7 +16,7 @@ author: "Matthew Beach"
   </header>
 <div></div>
   
-  <div class="contact-methods" padding-top:2rem>
+  <div class="contact-methods" padding-top:2rem;>
   {% include contact.html email="beachm002@mymail.mssu.edu" phone="(253)448-7789" %}
   </div>
 </section>
