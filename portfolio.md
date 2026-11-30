@@ -5,14 +5,14 @@ title: "Contact"
 <h1>My Portfolio</h1>
 
 <div>
+    <div style="display: flex; align-items, column; gap: 20px;">
     {% capture figma %}
     <iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="600" height="750" src="https://embed.figma.com/proto/J3IS4A6Yxa4MkA5z6J4Zec/BrandClock-Assignment?node-id=7-54&p=f&scaling=min-zoom&content-scaling=fixed&page-id=7%3A53&starting-point-node-id=7%3A54&embed-host=share" allowfullscreen></iframe>
     {% endcapture %}
 
     {% include portfolio_item.html embed=figma caption="Figma designed Brand Clock"  description="A Figma designed Brand Clock with scrolling text, Now is your Moment, Time, Chance." %}
-<div style="display: flex; align-items, column; gap: 20px;">
-     /* <img src="assets/2026puttputt.jpg" alt="descript..." width="400"> */
-      <div style="display:flex; flex-direction: column; gap: 1rem;">
+
+           <div style="display:flex; flex-direction: column; gap: 1rem;">
           <div>
     <h2>My Resume</h2>
 <p>Work Experience</p>
