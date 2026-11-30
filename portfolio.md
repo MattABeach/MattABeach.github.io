@@ -10,11 +10,11 @@ title: "Contact"
     {% endcapture %}
 
     {% include portfolio_item.html embed=figma caption="Figma designed Brand Clock"  description="A Figma designed Brand Clock with scrolling text, Now is your Moment, Time, Chance." %}
-
-    
-</div>
-
-<h2>My Resume</h2>
+<div style="display: flex; align-items, column; gap: 20px;">
+      <img src="assets/2026puttputt.jpg" alt="descript..." width="400"> 
+      <div style="display:flex; flex-direction: column; gap: 1rem;">
+          <div>
+    <h2>My Resume</h2>
 <p>Work Experience</p>
   <div>
     <time>2009 September - 2025 October</time>
@@ -28,5 +28,9 @@ title: "Contact"
     <p>Student. Gained technical skills and put into practical application for hands on experience.</p>
   </div>
  
+        </div>
+</div>   
+</div>
     
-  
+</div>
+
