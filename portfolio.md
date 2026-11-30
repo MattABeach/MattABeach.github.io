@@ -5,6 +5,7 @@ title: "Contact"
 <h1>My Portfolio</h1>
 
 <div>
+<div>
     <div class="centered-text figma-dir">
     <a href="https://www.figma.com/design/J3IS4A6Yxa4MkA5z6J4Zec/BrandClock-Assignment?node-id=7-53&t=istTNO71ogUvrVXH-1" target="_blank">
     <img src="assets/Brand_Clock_Img.png" alt="descript..." class="nav-links" width="400">
@@ -14,6 +15,7 @@ title: "Contact"
     <p>select Frame 1 (top-left of image) and press Shift+Space Bar.</p>
     </div>
 </div> 
+</div>
 
 <h2>My Resume</h2>
 <p>Work Experience</p>
