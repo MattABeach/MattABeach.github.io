@@ -10,6 +10,9 @@ author: "Matthew Beach"
     <p class="contact-intro">
       Interested in ...
     </p>
+    <li>Creating and Editing training videos.</li>
+    <li>Website design and creation.</li>
+    <li>Photography</li>
   </header>
 
   <div class="contact-methods">
