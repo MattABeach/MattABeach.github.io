@@ -11,7 +11,7 @@ title: "Contact"
 
     {% include portfolio_item.html embed=figma caption="Figma designed Brand Clock"  description="A Figma designed Brand Clock with scrolling text, Now is your Moment, Time, Chance." %}
 <div style="display: flex; align-items, column; gap: 20px;">
-      <img src="assets/2026puttputt.jpg" alt="descript..." width="400"> 
+     /* <img src="assets/2026puttputt.jpg" alt="descript..." width="400"> */
       <div style="display:flex; flex-direction: column; gap: 1rem;">
           <div>
     <h2>My Resume</h2>
