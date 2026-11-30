@@ -20,15 +20,15 @@
   background: transparent;
 }
 
-.figma-dir{
-    position: relative;
-    display: inline-block; /* Shrinks container to fit the image width */
-    text-align: center;
-  }
-
 .centered-text {
     position: absolute;
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
 }
+
+.figma-dir{
+    position: relative;
+    display: inline-block; /* Shrinks container to fit the image width */
+    text-align: center;
+  }
