@@ -14,8 +14,9 @@ author: "Matthew Beach"
     <li>Website design and creation.</li>
     <li>Photography</li>
   </header>
-
-  <div class="contact-methods">
+<div></div>
+  
+  <div class="contact-methods" gap= 2rem;>
   {% include contact.html email="beachm002@mymail.mssu.edu" phone="(253)448-7789" %}
   </div>
 </section>
