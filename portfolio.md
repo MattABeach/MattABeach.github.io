@@ -4,6 +4,7 @@ title: "Contact"
 ---
 <h1>My Portfolio</h1>
 <p>place holder</p>
+<img src="assets/Brand_Clock_Img.jpg" alt="descript..." width="400"> 
 <h2>My Resume</h2>
 <p>Work Experience</p>
   <div>
