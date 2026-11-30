@@ -21,8 +21,10 @@
 }
 
 .figma-dir{
-display:flex, 
-}
+    position: relative;
+    display: inline-block; /* Shrinks container to fit the image width */
+    text-align: center;
+  }
 
 .centered-text {
     position: absolute;
