@@ -19,3 +19,14 @@
   border:0px;
   background: transparent;
 }
+
+.figma-dir{
+display:flex, 
+}
+
+.centered-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
