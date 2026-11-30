@@ -8,6 +8,8 @@ title: "Contact"
     <a href="https://www.figma.com/design/J3IS4A6Yxa4MkA5z6J4Zec/BrandClock-Assignment?node-id=7-53&t=istTNO71ogUvrVXH-1">
     <img src="assets/Brand_Clock_Img.png" alt="descript..." class="nav-links" width="400">
   </a>
+    <p>To Preview the clock: click on the link,</p>
+    <p>select Frame 1 and press Shift+Space Bar.</p>
 </div>  
 <h2>My Resume</h2>
 <p>Work Experience</p>
