@@ -8,7 +8,7 @@ title: "Contact"
 
     <div class="image-container">
     <a href="https://www.figma.com/design/J3IS4A6Yxa4MkA5z6J4Zec/BrandClock-Assignment?node-id=7-53&t=istTNO71ogUvrVXH-1" target="_blank">
-    <img src="assets/Brand_Clock_Img.png" alt="descript..." class="nav-links" width="400" alt="Image of Figma designed Brand Clock with scrolling words.">
+    <img src="assets/Brand_Clock_Img.png" alt="Image of Figma designed Brand Clock with scrolling words." class="nav-links" width="400">
     </a>
        <div class="centered-text">
         <p>To Preview the clock: click on the link/image,</p>
